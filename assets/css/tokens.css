@@ -1,0 +1,148 @@
+/* ==========================================================================
+   Design Tokens — Abenteuer Visas USA
+   Paleta extraída del logo: azul corporativo + naranja cálido + neutros
+   ========================================================================== */
+
+:root {
+  /* ---------- Paleta de marca ---------- */
+  --brand-900: #1a3e73;
+  --brand-800: #214d8e;
+  --brand-700: #2c5ba6;        /* Azul principal del logo */
+  --brand-600: #3b6fc0;
+  --brand-500: #5083cf;
+  --brand-100: #e6eef9;
+  --brand-50:  #f3f7fc;
+
+  --accent-700: #d4881a;
+  --accent-600: #ec9a1f;
+  --accent-500: #f5a623;        /* Naranja principal del logo */
+  --accent-400: #f9b84a;
+  --accent-100: #fef1d9;
+  --accent-50:  #fff8ec;
+
+  /* ---------- Neutros ---------- */
+  --white:       #ffffff;
+  --ink-900:     #0f1724;
+  --ink-800:     #1b2534;
+  --ink-700:     #2d394b;
+  --ink-600:     #465266;
+  --ink-500:     #667085;
+  --ink-400:     #98a2b3;
+  --ink-300:     #d0d5dd;
+  --ink-200:     #e4e7ec;
+  --ink-100:     #f2f4f7;
+  --ink-50:      #f9fafb;
+
+  /* ---------- Semánticas ---------- */
+  --bg:          var(--white);
+  --bg-soft:     var(--ink-50);
+  --bg-muted:    var(--brand-50);
+  --surface:     var(--white);
+  --surface-alt: var(--ink-50);
+
+  --text:        var(--ink-900);
+  --text-muted:  var(--ink-600);
+  --text-soft:   var(--ink-500);
+  --text-invert: var(--white);
+
+  --border:        var(--ink-200);
+  --border-strong: var(--ink-300);
+  --divider:       var(--ink-100);
+
+  --brand:       var(--brand-700);
+  --brand-hover: var(--brand-800);
+  --accent:      var(--accent-500);
+  --accent-hover:var(--accent-600);
+
+  --success: #12b76a;
+  --warning: #f79009;
+  --danger:  #d92d20;
+  --info:    var(--brand-600);
+
+  /* ---------- Tipografía ---------- */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --fs-xs:  0.75rem;   /* 12 */
+  --fs-sm:  0.875rem;  /* 14 */
+  --fs-md:  1rem;      /* 16 */
+  --fs-lg:  1.125rem;  /* 18 */
+  --fs-xl:  1.25rem;   /* 20 */
+  --fs-2xl: 1.5rem;    /* 24 */
+  --fs-3xl: 1.875rem;  /* 30 */
+  --fs-4xl: 2.25rem;   /* 36 */
+  --fs-5xl: 3rem;      /* 48 */
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold:600;
+  --fw-bold:    700;
+  --fw-black:   800;
+
+  --lh-tight: 1.15;
+  --lh-snug:  1.35;
+  --lh-base:  1.55;
+  --lh-relax: 1.7;
+
+  /* ---------- Espaciado ---------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---------- Radios ---------- */
+  --r-xs:   6px;
+  --r-sm:   10px;
+  --r-md:   14px;
+  --r-lg:   18px;
+  --r-xl:   24px;
+  --r-full: 999px;
+
+  /* ---------- Sombras ---------- */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 36, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 36, 0.06), 0 1px 2px rgba(15, 23, 36, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 36, 0.06), 0 2px 4px rgba(15, 23, 36, 0.04);
+  --shadow-lg: 0 12px 28px rgba(15, 23, 36, 0.08), 0 4px 10px rgba(15, 23, 36, 0.04);
+  --shadow-xl: 0 24px 48px rgba(15, 23, 36, 0.10), 0 8px 16px rgba(15, 23, 36, 0.06);
+  --shadow-brand: 0 10px 28px rgba(44, 91, 166, 0.22);
+  --shadow-accent: 0 10px 28px rgba(245, 166, 35, 0.28);
+
+  /* ---------- Layout ---------- */
+  --container-max: 1200px;
+  --container-pad: clamp(16px, 4vw, 32px);
+
+  /* ---------- Motion ---------- */
+  --ease:       cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast:     120ms;
+  --t-base:     220ms;
+  --t-slow:     360ms;
+
+  /* ---------- Z-index ---------- */
+  --z-base:    1;
+  --z-raised:  10;
+  --z-sticky:  40;
+  --z-header:  50;
+  --z-fab:     60;
+  --z-modal:   70;
+
+  /* ---------- Focus ---------- */
+  --ring: 0 0 0 3px rgba(44, 91, 166, 0.28);
+  --ring-accent: 0 0 0 3px rgba(245, 166, 35, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-base: 0ms;
+    --t-slow: 0ms;
+  }
+}
